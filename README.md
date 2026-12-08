@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Krish 👋
 
-<!--
-**krish1365/krish1365** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 1st-year **B.Tech Information Technology** student passionate about software development, automation, and building practical tools in the AI era.
 
-Here are some ideas to get you started:
+### 🚀 Currently Working On
+- 🐍 Mastering **Python** for scripting, APIs, and AI-powered applications
+- 💻 Strengthening core computer science fundamentals with **C** in college labs
+- 🛠️ Building a consistent habit of version control with **Git & GitHub**
+- 🌱 Documenting my daily coding journey and mini-projects in public
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python, C
+- **Tools:** Git, GitHub, VS Code, Linux Command Line
+- **Exploring Next:** REST APIs, LLM Integrations, Data Structures & Algorithms
+
+### 📌 Featured Repositories (Coming Soon!)
+- 1st-year-coding-journey — My weekly C and Python practice scripts.
+
+
+### 📫 Connect With Me
+- **LinkedIn:** [krish kumar](https://www.linkedin.com/in/krish-kumar-a5101b442)
+- **Email:**<krishkumar83050@gmail.com>
+-
+
+
+
