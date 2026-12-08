@@ -13,7 +13,7 @@ I'm a 1st-year **B.Tech Information Technology** student passionate about softwa
 - **Tools:** Git, GitHub, VS Code, Linux Command Line
 - **Exploring Next:** REST APIs, LLM Integrations, Data Structures & Algorithms
 
-### 📌 Featured Repositories (Coming Soon!)
+### 📌 Featured Repositories 
 - 1st-year-coding-journey — My weekly C and Python practice scripts.
 
 
